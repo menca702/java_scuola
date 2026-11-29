@@ -3,8 +3,8 @@ import java.io.IOException;
 public class App {
     public static void main(String[] args) throws Exception {
         try {
-            // Campionato con 2 squadre
-            GestioneCampionato gestione = new GestioneCampionato(2);
+            // Campionato con 3 squadre
+            GestioneCampionato gestione = new GestioneCampionato(3);
 
             gestione.inserimentoSquadra();
             gestione.inserimentoSquadra();
