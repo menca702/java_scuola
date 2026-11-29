@@ -1,3 +1,5 @@
+package PrimoEsempioSynchronized;
+
 public class ThreadIncrementa extends Thread{
 
     private final Contatore contatore;
