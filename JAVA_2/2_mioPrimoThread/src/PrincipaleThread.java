@@ -1,5 +1,4 @@
 import java.io.IOException;
-import PrimoEsempioSynchronized.Contatore;
 
 public class PrincipaleThread {
 

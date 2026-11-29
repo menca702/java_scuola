@@ -1,5 +1,3 @@
-package mioPrimoThread;
-
 public class Contatore extends Thread {
 
     String nome;

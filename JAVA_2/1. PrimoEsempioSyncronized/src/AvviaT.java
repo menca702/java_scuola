@@ -1,8 +1,6 @@
-package PrimoEsempioSynchronized;
-
 public class AvviaT {
 
-    // Metodo principale Contenuto in AvviaT
+    // Metodo principale
     public static void main(String[] args) throws InterruptedException {
         
         Contatore c = new Contatore();

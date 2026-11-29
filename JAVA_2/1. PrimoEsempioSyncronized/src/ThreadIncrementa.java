@@ -1,5 +1,3 @@
-package PrimoEsempioSynchronized;
-
 public class ThreadIncrementa extends Thread{
 
     private final Contatore contatore;
@@ -12,7 +10,6 @@ public class ThreadIncrementa extends Thread{
 
     public void run() {
         for (int i = 0; i < volte; i++) {
-
             contatore.incrementa();
         }
     }
