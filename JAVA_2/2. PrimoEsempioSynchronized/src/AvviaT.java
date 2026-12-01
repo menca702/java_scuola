@@ -1,5 +1,3 @@
-package PrimoEsempioSynchronized;
-
 public class AvviaT {
 
     // Metodo principale

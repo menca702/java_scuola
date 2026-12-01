@@ -1,5 +1,3 @@
-package PrimoEsempioSynchronized;
-
 public class Contatore extends Thread{
     
     private int valore = 0;
