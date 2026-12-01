@@ -19,6 +19,7 @@ public class eseRaceCondition {
 
 /*
 Il risultato è sempre diverso perchè i thread sono indipendenti 
+(con pochi incrementi è possibile che il risultato sia sempre lo stesso, ma con molti incrementi il risultato sarà sempre diverso)
 e l'ordine in cui le righe vengono eseguite può cambiare perchè vengono eseguiti in parallelo
 ed è lo scheduler a decidere quale thread eseguire.
 inoltre l'incremento è un'operazione non atomica, 
