@@ -1,15 +1,18 @@
 public class cometa {
     public static void main(String[] args) throws Exception {
-        Persona p1 = new Persona("Luca");
-        Persona p2 = new Persona("Maria");
-        Persona p3 = new Persona("Miriam");
-        Persona p4 = new Persona("Marta");
-        Persona p5 = new Persona("Giovanni");
-        Persona p6 = new Persona("Francesco");
-        Persona p7 = new Persona("Giulia");
-        Persona p8 = new Persona("Alessandro");
-        Persona p9 = new Persona("Federico");
-        Persona p10 = new Persona("Chiara");
+
+        Telescopio t = new Telescopio();
+        
+        Persona p1 = new Persona("Luca", t);
+        Persona p2 = new Persona("Maria", t);
+        Persona p3 = new Persona("Miriam", t);
+        Persona p4 = new Persona("Marta", t);
+        Persona p5 = new Persona("Giovanni", t);
+        Persona p6 = new Persona("Francesco", t);
+        Persona p7 = new Persona("Giulia", t);
+        Persona p8 = new Persona("Alessandro", t);
+        Persona p9 = new Persona("Federico", t);
+        Persona p10 = new Persona("Chiara", t);
 
         p1.start();
         p2.start();
